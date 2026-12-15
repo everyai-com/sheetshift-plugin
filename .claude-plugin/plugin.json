@@ -1,0 +1,26 @@
+{
+  "name": "sheetshift",
+  "version": "1.0.0",
+  "description": "Convert and clean tables: convert table, clean table, column stats, split column.",
+  "author": {
+    "name": "Magicteams AI"
+  },
+  "homepage": "https://sheet-shift.magicteams.ai/",
+  "repository": "https://github.com/everyai-com/sheetshift-plugin",
+  "license": "MIT",
+  "keywords": [
+    "clean",
+    "column",
+    "convert",
+    "split",
+    "stats",
+    "table",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "SheetShift",
+  "documentationUrl": "https://sheet-shift.magicteams.ai/",
+  "supportUrl": "https://sheet-shift.magicteams.ai/support",
+  "privacyPolicyUrl": "https://sheet-shift.magicteams.ai/privacy",
+  "termsOfServiceUrl": "https://sheet-shift.magicteams.ai/terms"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "sheetshift",
+  "description": "SheetShift: Convert and clean tables.",
+  "owner": {
+    "name": "Magicteams AI"
+  },
+  "plugins": [
+    {
+      "name": "sheetshift",
+      "source": "./",
+      "description": "Convert and clean tables: convert table, clean table, column stats, split column."
+    }
+  ]
+}

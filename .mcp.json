@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sheetshift": {
+      "type": "http",
+      "url": "https://sheet-shift.magicteams.ai/mcp"
+    }
+  }
+}
